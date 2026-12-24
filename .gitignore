@@ -1,0 +1,19 @@
+# Secret keys & passwords
+.env
+
+# Virtual environments
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# PyCharm & VS Code settings
+.idea/
+.vscode/
+
+# OS junk files
+.DS_Store
+Thumbs.db
+
