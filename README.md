@@ -18,6 +18,12 @@ Ball-by-ball match records from Cricsheet are stored as nested JSON files, which
 
 3. **Power BI Scouting Dashboard (`Dashboard/`)**
    - Built a **4-page interactive Power BI dashboard** connected to the modeled data for player comparison and match analysis.
+## Dashboard Preview
+
+![IPL Dashboard Page 1](assets/01_Tournament%20Overview.png)
+![IPL Dashboard Page 2](assets/02_Batter%20Scouting.png)
+![IPL Dashboard Page 3](assets/03_Bowler%20Scouting.png)
+![IPL Dashboard Page 4](assets/04_1vs1%20Matchup.png)
 
 ## Tech Stack
 
